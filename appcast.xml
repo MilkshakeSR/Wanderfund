@@ -3,6 +3,20 @@
     <channel>
         <title>Wanderfund</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 02 Dec 2026 21:42:13 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/Wanderfund</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Wanderfund 1.1.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#e2556b}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}}</style></head>
+<body><h2>Wanderfund 1.1.0</h2><p>Works with Atlas: add expenses and check trip savings by asking Atlas.</p><h3>Added</h3><ul><li>**Works with Atlas**: ask Atlas &quot;add a $12 lunch to my Japan trip&quot; or &quot;how much have I saved for my trip?&quot;. Wanderfund now opens wanderfund:// links (wanderfund://expense/add?trip=…&amp;amount=…, wanderfund://trip?name=…) and keeps a small summary on this Mac (each trip&#x27;s name, dates, savings and spending totals) in ~/Library/Application Support/Wanderfund/status.json. Settings → General → &quot;Share a summary with other apps&quot; turns the summary off and removes the file.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/Wanderfund/releases/download/v1.1.0/Wanderfund.dmg" length="4275264" type="application/octet-stream" sparkle:edSignature="H7NJQwazt1dlmFTz4INcAiYLPRsanSdF5ysoevuzjWLBRTKT4L0XYBMAuepr1vqUwAQm+Fhqp3qy7Ii2DH/UDA=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Sat, 07 Nov 2026 14:03:23 +1100</pubDate>
             <link>https://github.com/MilkshakeSR/Wanderfund</link>
